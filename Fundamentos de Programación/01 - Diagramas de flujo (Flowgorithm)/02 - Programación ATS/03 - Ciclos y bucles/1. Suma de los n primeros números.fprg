@@ -4,19 +4,19 @@
         <attribute name="name" value="26. Diagrama de Flujo en DFD - Ciclos o Bucles - Qu&#233; es un ciclo o bucle"/>
         <attribute name="authors" value="K"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-11-08 03:45:55 p.&#160;m."/>
+        <attribute name="saved" value="2026-11-19 02:06:03 p.&#160;m."/>
         <attribute name="created" value="SztERVNLVE9QLTRPUjYzUUI7MjAyNi0xMS0wNzsxMTowMzoyMyBwLsKgbS47MjcxMg=="/>
-        <attribute name="edited" value="SztERVNLVE9QLTRPUjYzUUI7MjAyNi0xMS0wODswMzo0NTo1NSBwLsKgbS47MTY7Mjg4Nw=="/>
+        <attribute name="edited" value="SztERVNLVE9QLTRPUjYzUUI7MjAyNi0xMS0xOTswMjowNjowMyBwLsKgbS47MTg7Mjg4MA=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="contador, suma, N" type="Integer" array="False" size=""/>
+            <declare name="numero, suma, iterador" type="Integer" array="False" size=""/>
             <output expression="&quot;Ingrese un n&#250;mero: &quot;" newline="True"/>
-            <input variable="N"/>
+            <input variable="numero"/>
             <assign variable="suma" expression="0"/>
-            <for variable="contador" start="1" end="N" direction="inc" step="1">
-                <assign variable="suma" expression="suma + contador"/>
+            <for variable="iterador" start="1" end="numero" direction="inc" step="1">
+                <assign variable="suma" expression="suma + iterador"/>
             </for>
             <output expression="suma" newline="True"/>
         </body>
