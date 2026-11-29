@@ -1,3 +1,8 @@
+# Realizar un programa que solicite la carga por teclado de dos números, 
+# si el primero es mayor al segundo informar su suma y diferencia, 
+# en caso contrario informar el producto y la división del primero respecto al segundo.
+
+
 num1=int(input("Ingrese el primer número: "))
 num2=int(input("Ingrese el segundo número: "))
 

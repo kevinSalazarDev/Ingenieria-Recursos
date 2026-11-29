@@ -1,3 +1,5 @@
+# Realizar un programa que lea cuatro valores numéricos e informar su suma y promedio.
+
 num1=int(input("Ingrese el primer número: "))
 num2=int(input("Ingrese el segundo número: "))
 num3=int(input("Ingrese el tercer número: "))

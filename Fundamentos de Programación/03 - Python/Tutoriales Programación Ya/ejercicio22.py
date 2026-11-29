@@ -1,0 +1,10 @@
+# Se ingresan por teclado tres números, si todos los valores ingresados 
+# son menores a 10, imprimir en pantalla la leyenda
+# "Todos los números son menores a diez".
+
+numero1 = int(input("Ingrese el primer número: "))
+numero2 = int(input("Ingrese el segundo número: "))
+numero3 = int(input("Ingrese el tercer número: "))
+
+if numero1 < 10 or numero2 < 10 or numero3 < 10:
+    print("Todos los números son menores a diez")

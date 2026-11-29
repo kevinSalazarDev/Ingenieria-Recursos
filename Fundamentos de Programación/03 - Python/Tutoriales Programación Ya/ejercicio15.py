@@ -1,3 +1,7 @@
+# Se cargan por teclado tres números distintos.
+# Mostrar por pantalla el mayor de ellos.
+
+
 numero1 = int(input("Ingrese el primer número: "))
 numero2 = int(input("Ingrese el segundo número: "))
 numero3 = int(input("Ingrese el terecer número: "))
